@@ -1,0 +1,28 @@
+# Simulation output
+build/
+*.vcd
+*.fst
+*.log
+
+# OpenLane full run data
+openlane/runs/*
+
+# Keep documentation placeholders
+!openlane/runs/.gitkeep
+
+# Temporary and backup files
+*.bak
+*.tmp
+*~
+.DS_Store
+__pycache__/
+*.pyc
+
+# Archives
+*.tar.gz
+*.zip
+
+# Large physical databases
+*.gds
+*.odb
+*.mag

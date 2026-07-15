@@ -1,0 +1,30 @@
+{
+  "DESIGN_NAME": "apb_sram_top",
+
+  "VERILOG_FILES": [
+    "dir::../rtl/apb_sram_ctrl.v",
+    "dir::../rtl/sram_1rw_sync.v",
+    "dir::../rtl/apb_sram_top.v"
+  ],
+
+  "CLOCK_PORT": "PCLK",
+  "CLOCK_PERIOD": 20.0,
+
+  "PNR_SDC_FILE": "dir::../constraints/apb_sram.sdc",
+  "SIGNOFF_SDC_FILE": "dir::../constraints/apb_sram.sdc",
+
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50,
+  "FP_SIZING": "relative",
+
+  "RUN_HEURISTIC_DIODE_INSERTION": true,
+
+  "RUN_POST_GRT_DESIGN_REPAIR": true,
+  "RUN_POST_GRT_RESIZER_TIMING": true,
+
+  "pdk::sky130A": {
+    "scl::sky130_fd_sc_hd": {
+      "CLOCK_PERIOD": 20.0
+    }
+  }
+}

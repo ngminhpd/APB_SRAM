@@ -1,0 +1,9 @@
+
+17. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\PRDATA' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\PREADY' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\PSLVERR' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\sram_cs' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\sram_we' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\sram_addr' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.
+No latch inferred for signal `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.\sram_wdata' from process `$paramod$31bccf0d2332ae0eefe4183b99b18ae3a36fe260\apb_sram_ctrl.$proc$/home/nguyen/openlane2/apb_sram_project/rtl/apb_sram_ctrl.v:161$24'.

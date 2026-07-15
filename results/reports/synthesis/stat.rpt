@@ -1,0 +1,45 @@
+147. Printing statistics.
+
+=== apb_sram_top ===
+
+   Number of wires:               5743
+   Number of wire bits:           5836
+   Number of public wires:        2132
+   Number of public wire bits:    2225
+   Number of ports:                 10
+   Number of port bits:            103
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5767
+     sky130_fd_sc_hd__a21o_2         1
+     sky130_fd_sc_hd__a221o_2      392
+     sky130_fd_sc_hd__a22o_2       699
+     sky130_fd_sc_hd__and2_2        33
+     sky130_fd_sc_hd__and2b_2       11
+     sky130_fd_sc_hd__and3_2         2
+     sky130_fd_sc_hd__and3b_2        7
+     sky130_fd_sc_hd__dfrtp_2       42
+     sky130_fd_sc_hd__dfxtp_2     2080
+     sky130_fd_sc_hd__inv_2          2
+     sky130_fd_sc_hd__mux2_1      2088
+     sky130_fd_sc_hd__nand2_2       65
+     sky130_fd_sc_hd__nand2b_2       1
+     sky130_fd_sc_hd__nand3_2        1
+     sky130_fd_sc_hd__nor2_2         3
+     sky130_fd_sc_hd__nor3_2         3
+     sky130_fd_sc_hd__nor3b_2        6
+     sky130_fd_sc_hd__o21a_2       118
+     sky130_fd_sc_hd__o21ai_2        3
+     sky130_fd_sc_hd__o22a_2        27
+     sky130_fd_sc_hd__o31a_2         1
+     sky130_fd_sc_hd__o31ai_2        1
+     sky130_fd_sc_hd__o32a_2         5
+     sky130_fd_sc_hd__or2_2         43
+     sky130_fd_sc_hd__or3_2          4
+     sky130_fd_sc_hd__or3b_2         2
+     sky130_fd_sc_hd__or4_2        127
+
+   Chip area for module '\apb_sram_top': 84101.910400
+     of which used for sequential elements: 45345.990400 (53.92%)
+
